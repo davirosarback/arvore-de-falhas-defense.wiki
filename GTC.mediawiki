@@ -1,0 +1,346 @@
+<div style="font-size:500%; color:#00a335">''' GTC 
+Segurança Eletrônica'''</div>
+
+{| style="border-spacing:8px;margin:0px -8px" width="100%"
+<!--Caixa Home & Office-->
+|class="MainPageBG" style="width:70%;border:0px solid #8BE0C9; background-color:#ffffff; vertical-align:top; -moz-border-radius:10px"| 
+
+<!-- ADICIONAR NOVIDADES: ARQUIVOS (FIRMWARE, CHANGELOG, SOFTWARE, MANUAL) UPADOS NO SITE, VIDEOS TUTORIAIS, TUTORIAIS, ALINHAMENTOS, MUDANÇAS NA WIKI, ADIÇÃO DE INFO. EXTRAS -->
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|-'Classificação de Parceitros
+|}
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+
+
+|-
+|}
+
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px" | <div style="text-align:center;'' color:#ffffff">'''GESTÃO TÉCNICA DE CANAIS'''</div>
+|}
+
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px"  | <div style="float:left; color:#ffffff">'''PORTAL '''</div>
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px"  | <div style="float:left; color:#ffffff">'''EXPORTAÇÃO'''</div>
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px"  | <div style="float:left; color:#ffffff">'''CALCULADORAS'''</div>
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px"  | <div style="float:left; color:#ffffff">'''PROCESSOS'''</div> 
+|-
+
+<!--FIM LINHA 1 -->
+<!--LINHA 2 --> 
+<!--2x1 Menus gravadores  -->
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|
+<div>
+*[https://extranet.intelbras.com.br/assistencia-tecnica/garantia Portal de Garantia do Produto]
+*[https://assist.intelbras.com.br/bin/at/  Manuais de Trabalho]
+*[http://10.1.1.71:31080/totvs-login/loginForm  Portal TOTVS]
+*[https://intelbras.klassmatt.com.br/MenuPrincipal.aspx?k=9630l1jwrhfvbyqfqsg0do31t1jz_1036 KLASSMATT]
+*[https://intelbras.softexpert.com/softexpert/workspace?page=home SE SUITE]
+*[https://suporte.intelbras.com.br/index.php/GTC_Documenta%C3%A7%C3%A3o_Extra  Mapas]
+*[https://intelbrascombr-my.sharepoint.com/:x:/r/personal/je050036_intelbras_com_br/_layouts/15/doc2.aspx?sourcedoc=%7B0CB0C7D0-5237-4C50-8F73-226FB22D0CC3%7D&file=Reservar.xlsx&action=editnew&mobileredirect=true&wdNewAndOpenCt=1719420671086&ct=1719420671684&wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdPreviousSessionSrc=HarmonyWeb&wdPreviousSession=f7e4fb6c-f398-425a-8d13-2b97565afc97&cid=b3131f48-2110-4dbe-a4a4-7c7a86ec888c&wdExp=TEAMS-TREATMENT&wdhostclicktime=1719424463852&web=1_ Calendario Equipe]
+</div>
+
+<!--FIM Menus CONTROLE   --> 
+<!--2x2 Menus câmeras -->
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|
+<div>
+*[https://suporte.intelbras.com.br/index.php/Atalhos_blip_Espanhol Atalhos Blip Espanhol]
+*[https://www.intelbras.com/es/canales Distribuidores Exportação]
+*[https://suporte.intelbras.com.br/images/0/01/Manual_de_Trabalho_-_Espanhol.pdf Manual de Trabalho - Espanhol]
+*[https://suporte.intelbras.com.br/images/a/ab/Procedimentos_para_trocas.pdf Procedimentos Para Trocas]
+*[https://suporte.intelbras.com.br/images/4/44/Procedimiento_de_Trabalho_%281%29.pdf Procedimentos de Trabalho]
+*[https://suporte.intelbras.com.br/images/6/62/Troca_Expressa_Plano_Piloto.pdf Troca Expressa - Plano Piloto]
+*[https://suporte.intelbras.com.br/index.php/Nome_e_Regi%C3%A3o_de_cada_um_dos_Trader Nome e Região de cada um dos Trader]
+</div>
+
+<!--FIM Menus CRM -->
+<!--2x3 Menus softwares --> 
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|                                               
+<div>
+*[https://docs.google.com/spreadsheets/d/13-1sybVQisCpaU-HdxGkvjsY3FBejHKcxfYcw98L5j0/edit?gid=1392205996#gid=1392205996 Calculadora de integração de CFTV e Redes]
+*[https://hubhotsites.intelbras.com.br/calculadoradeviabilidadecftv/index.html Calculadora de viabilidade de sistemas CFTV]
+*[https://www.jvsg.com/storage-bandwidth-calculator/ Calculadora de pacotes de rede]
+</div>
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|                                                                         
+<div>
+
+*[https://suporte.intelbras.com.br/index.php/PRATICAS_DE_ATENDIMENTO  Praticas de Atendimento]
+*[https://suporte.intelbras.com.br/index.php/PRODUTO_SUBSTITUTO Produto Substituto]
+*[https://docs.google.com/spreadsheets/d/1GYkeZWYFEL-_gMH4fB4ADuYOkIWXnDcSDAzakQ_saoQ/edit?gid=991189810#gid=991189810 Contato ADM]
+*[https://docs.google.com/spreadsheets/d/1cff30ZoNsazkVAYKhi2qFw_YP3ptDZO7CZcqb8m3mu0/edit?gid=0#gid=0 Registros_Defeitos]
+*[https://intelbrascombr-my.sharepoint.com/:x:/r/personal/wa054927_intelbras_com_br/_layouts/15/Doc.aspx?sourcedoc=%7B7DF5E8FE-04B9-47A7-B946-79524EBE1036%7D&file=arvore%20de%20preenchimentos%20salesforce.xlsx&fromShare=true&action=default&mobileredirect=true Arvore de Preenchimento Salesforce]
+*[https://suporte.intelbras.com.br/index.php/Tabela_Pol%C3%ADtica_de_P%C3%B3s_Venda Tabela Política de Pós Venda]
+</div>
+|}
+
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|-'Classificação de Parceitros
+|}
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+
+|-
+|}
+
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px" | <div style="text-align:center;'' color:#ffffff">'''LINHA SEGURANÇA - CFTV'''</div>
+|}
+
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px"  | <div style="float:left; color:#ffffff">'''Gravadores'''</div>
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px"  | <div style="float:left; color:#ffffff">'''Câmeras'''</div>
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px"  | <div style="float:left; color:#ffffff">'''Softwares'''</div>
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px"  | <div style="float:left; color:#ffffff">'''Acessorios'''</div> 
+|-
+
+<!--FIM LINHA 1 -->
+<!--LINHA 2 --> 
+<!--2x1 Menus gravadores  -->
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|
+<div>
+*[[Linha mhdx |Linha MHDX]]
+*[[Linha hdcvi |Linha HDCVI]]
+*[[Linha analogico |Linha Analógica]]
+*[[Linha nvr |Linha NVR]]
+*[https://suporte.intelbras.com.br/images/f/f4/Bateria_interna_dos_gravadores_2024.pdf Bateria Interna dos Gravadores-2024]
+</div>
+
+<!--FIM Menus CONTROLE   --> 
+<!--2x2 Menus câmeras -->
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|
+<div>
+*[[HDCVI|Linha HDCVI]]
+*[[multi-hd|Linha MULTI-HD]]
+*[[IP|Linha IP]]
+*[[Speed Dome|Speed Domes]]
+*[[Infravermelho|Linha Analógica]]
+</div>
+
+<!--FIM Menus CRM -->
+<!--2x3 Menus softwares --> 
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|                                               
+<div>
+*[[Celulares|APP para Celular]]
+*[[Software Desktop|Software de Desktop]]
+*[[API e SDK| API e SDK]]
+</div>
+<!--FIM Menus ENERGIA -->
+<!--2x4 Menus acessorios -->
+</div>
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|                                                                         
+<div>
+*[[HDs | HDs]]
+*[[Mesas operadoras| Mesas]]
+*[[Baluns| Baluns]]
+*[[Microfones]]
+*[[Multi-Box | Multibox]]
+*[[Acessórios_cftv | Acessórios]]
+*[https://suporte.intelbras.com.br/images/7/77/Comparativo_VEX_Intelbras.pdf Comparativo Vex]
+</div>
+|}
+
+
+
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|-
+|}
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000;text-align: left;  padding-left: 7px; -moz-border-radius:10px" | <div style="text-align:center;'' color:#ffffff">'''PROCESSO DE TROCA EXPRESSA'''</div>
+|-
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|
+<div>
+
+<strong>Tem alguma dúvida sobre o processo de troca expressa? Aqui estão os principais passos:</strong>
+
+
+<b>1. Validação de Período de Garantia:</b> Verifique a nota fiscal ou o número de série do produto para confirmar se ainda está dentro do período de garantia.
+
+
+<b>2.Validação Funcional:</b> Teste o produto em bancada para verificar se apresenta o sintoma alegado pelo cliente.
+
+
+<b>3.Validação Visual:</b>
+
+* Inspecione o case externo para verificar se há algum dano físico ou oxidação nos conectores.(Etiqueta rasurada/danificada tambem descarateriza a garantia).
+* Verifique internamente a placa do produto para identificar se há componentes estourados/estufados e sinais de carbonização/oxidação (especialmente em produtos que não possuem certificação IP66/IP67).
+
+<u><b>A intelbras disponibilizou um treinamento em EAD sobre o processo de troca expressa:</b></u> https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby9jdXJzb3Nfdmlldy5hc3AmQ3Vyc29JRD02MjgwJmt0X2RpZGF4aXM9dG9w
+
+
+
+<b>Situações para anexar o e-mail enviado pelo adminstrativo com o número do Caso no Portal Assist:</b>
+
+O e-mail com o número de protocolo deve ser anexado em duas situações.
+
+<b>Situação 1:</b>
+Quando uma exceção é autorizada para troca.
+Exemplo: Uma câmera saiu de fábrica sem os conectores de alimentação e vídeo. Nesse caso, é necessário gerar um número de caso para justificar a troca.
+
+<b>Situação 2:</b>
+Quando um boletim indica que o produto específico deve passar pelo suporte para a troca.
+Exemplo: Um boletim informa que a luminária modelo X só poderá ser trocada após passar pelo suporte.
+Observação: Os boletins nunca generalizam para todos os modelos de produtos, sempre especificam qual modelo precisa passar por esse processo.
+
+[https://suporte.intelbras.com.br/images/8/8e/Comunicado_-_Recusa_HDs.v2_7.pdf <u><strong>Criterios de Recusa HDs</strong></u>]
+</div>
+|}
+
+
+
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|-
+|}
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px" | <div style="text-align:center;'' color:#ffffff">'''CLASSIFICAÇÃO DE PARCEIROS'''</div>
+|-
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|
+<div>
+                        [[Arquivo:Classificação do Parceiro Intelbras.png]]
+
+*[http://sjo-callcent-01/verticais/dedicado.php Consulta parceiro Intelbras]
+
+*[https://sts1.intelbras.com.br/adfs/ls/?wa=wsignin1.0&wtrealm=https%3a%2f%2fcrm2015.intelbras.com.br%2f&wctx=rm%3d1%26id%3d2fc5bd7d-efe9-4be4-b56d-4a50eda1a28f%26ru%3dhttps%253a%252f%252fcrm2015.intelbras.com.br%252fmain.aspx&wct=2024-06-07T14%3a59%3a22Z&wauth=urn%3aoasis%3anames%3atc%3aSAML%3a1.0%3aam%3apassword#580657961 Participantes do PCI]
+
+*[https://suporte.intelbras.com.br/index.php/Tabela_transferencia_distribuidor Tabela de transferências - Suporte ao distribuidor] 
+</div>
+
+|}
+<br/>
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|-
+|}
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+
+|width=25%; style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #000000; text-align: left;  padding-left: 7px; -moz-border-radius:10px" | <div style="text-align:center;'' color:#ffffff">'''Informações'''</div>
+|-
+
+|style="vertical-align:top;border:1px solid #8BE0C9;"|
+<div>
+<gallery>
+Image:Icone-video.png|link=http://suporte.intelbras.com.br/index.php/Videos_Tutoriais_CFTV |<html><div style='text-align: center;'><a href="http://suporte.intelbras.com.br/index.php/Videos_Tutoriais_CFTV" target="_blank">Vídeos</a></html></div><br/>
+Image:Icone-pdf.png|link=http://suporte.intelbras.com.br/index.php/Tutoriais_PDF_CFTV |<html><div style='text-align: center;'><a href="http://suporte.intelbras.com.br/index.php/Tutoriais_PDF_CFTV" target="_blank">PDF</a></html>
+Image:Icone-ideia.png|link=https://suporte.intelbras.com.br/images/4/4a/Manual_Distribuidor_PCI%28Powered_by_MaxAI%29.pdf | <html><div style='text-align: center;'><a href=https://suporte.intelbras.com.br/images/4/4a/Manual_Distribuidor_PCI%28Powered_by_MaxAI%29.pdf target="_blank">Manual Distribuidor PCI</a></html></div><br/></div><br/>
+</gallery>
+</div>
+|}
+<br/>
+<!--Caixa Links Úteis-->
+|class="MainPageBG" style="width:50%;border:0px solid #8BE0C9; background-color:#ffffff; vertical-align:top; -moz-border-radius:10px"| 
+{| width="100%" cellpadding="2" cellspacing="5" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|-
+
+
+! style="background-color: #00a335; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 120%; border: 0px solid #1C1C1C; text-align: left;  padding-left: 7px; -moz-border-radius:10px"  | <div style="float:left; color:#ffffff;">Acesso Rápido</div>
+|-
+| style="font-family:Verdana, Arial, Helvetica, sans-serif;border:1px solid #8BE0C9; font-size: 100%" | <div id="mp-dyk">
+
+*<span style="font-size:110%; color:#27408B" > '''Ferramentas''' </span>
+:*[http://10.1.31.29:8107 Calculadoras]
+:*[https://hubhotsites.intelbras.com.br/calculadoradeviabilidadecftv/index.html Calculadora de viabilidade - CFTV]
+:*[[Ferramentas e Utilidades | Ferramentas e Utilidades]]
+:*[http://10.1.1.112/TI/TI/Wiki/ISEC/INTERFACE-MHDX3104/index.html Interface Web MHDX 3104]
+:*[[Teste de Portas | Teste de Portas]]
+:*[[Tutoriais_ISEC| Tutoriais ISEC]]
+:*[https://painel-admin-app-site.intelbras.com.br/verificar-parceiro| Verificação de Assistência]
+:*[https://www.onvif.org/ Onvif - Pesquisa de homologação do protocolo]
+:*[http://10.1.31.29:8113/ Consulta de NS]
+:*[[Consultar Distribuidor | Consultar Distribuidor]]
+
+*<span style="font-size:110%; color:#27408B" > '''Tabelas''' </span>
+
+:*[https://suporte.intelbras.com.br/index.php/Inventario_CFTV Inventário]
+:*[http://10.1.31.45:2601/index.html Tabela Comparativa Beta]
+:*[[Tabelascomparativas| Tabelas Comparativas (Antigo)]]
+:*[http://suporte.intelbras.com.br/index.php/Tabela_phase_out Tabela de Phase Out]
+:*[http://www.capacitacao.intelbras.com.br:8100/ Tabela Celulares]
+:*[[Tabela Firmware | Tabela de gravadores que compartilham firmware]]
+:*[http://suporte.intelbras.com.br/index.php/Tabela_Comparativa_DVRs Tabela Comparativa IVS DVRs]
+:*[http://suporte.intelbras.com.br/index.php/Tabela_Comparativa_NVRs Tabela Comparativa IVS NVRs]
+:*[http://suporte.intelbras.com.br/index.php/Tabela_Comparativa_VEX_Intelbras Tabela Comparativa VEX Intelbras]
+
+*<span style="font-size:110%; color:#27408B" > '''Transferências''' </span>
+
+:*[https://sgi.intelbras.com.br/controles3/transfprod1.php Tabela de Transferências]
+:*[http://suporte.intelbras.com.br/images/b/b6/Dicas-transferencia-completo-para-cftv.pdf Transferências de CFTV para Redes]
+
+*<span style="font-size:110%; color:#27408B" > '''Suporte''' </span>
+
+:*[[Preenchimento de Casos |Preenchimento de Casos]]
+:*[[Dicas e Tutoriais | Dicas e Tutoriais]]
+:*[[Neste_caso,_o_que_fazer%3F | Neste caso o que fazer?]]
+:*[[Processos_CFTV | Processos Corporativos - Unidade de Segurança
+]]
+:*[[Principais atendimentos - CFTV | Principais atendimentos]]
+:*[[ISEC_Respostas prontas |Respostas Prontas]]
+:*[[Lançamentos ISEC | Lançamentos ISEC]]
+
+*<span style="font-size:110%; color:#27408B" > '''Senha''' </span>
+
+:*[[Contra senha VIP| Gerador de contra senha - Jufeng]]
+:*[[Recuperacao senha | Recuperação de Senha - PeD]]
+:*[[Recuperação Senha| Recuperação Senha]]
+
+*<span style="font-size:110%; color:#27408B" > '''Laboratório''' </span>
+
+:*[[Análises de Defeito | Análises de Defeito]]
+:*[[ISEC Check-List para mau funcionamentos | Check-List para Mau Funcionamentos]]
+:*[[Produtos_x_Responsáveis | Produtos x Responsáveis]]
+:*[https://suporte.intelbras.com.br/index.php/Organiza%C3%A7%C3%A3o_Lab  Organização do rack - laboratório]
+*<span style="font-size:110%; color:#27408B" > '''Procedimentos''' </span>
+
+:*[https://support-en.wd.com/app/warrantystatus Western Digital - Verificação de Garantia de HD]
+:*[http://suporte.intelbras.com.br/images/1/1d/Consulta-troca-expressa.pdf Consultar troca expressa]
+:*[[Chamadas Recentes ICC | Chamadas Recentes ICC]]
+:*[https://suporte.intelbras.com.br/index.php/Procedimentos_SAC Procedimentos SAC]
+:*[[Produtividade | Produtividade]]
+:*[[Pausas_CFTV | Registro de Pausas - CFTV]]
+:*[[Suporte_dedicado_CFTV | Suporte Dedicado]]
+
+*<span style="font-size:110%; color:#27408B" > '''Atendimento''' </span>
+
+:*[https://intelbras.lightning.force.com/ Sales Force]
+:*[http://icc.intelbras.com.br/scripter/intelbras/App/BrowserApp.xbap ICC - Página de login da Teclan]
+:*[https://crm2015.intelbras.com.br CRM 2015]
+:*[https://intelbras.desk.blip.ai BLIP]
+:*[https://www.situacao-cadastral.com/  Situação cadastral - Consulta de CPF]
+:*[https://certidao.trt3.jus.br/certidao/feitosTrabalhistas/aba1.emissao.htm TRT - Consulta de CPF]
+
+*<span style="font-size:110%; color:#27408B" > '''Extra''' </span>
+:*[[Status TeamViewer | Status TeamViewer]]
+:*[http://blog.intelbras.com.br/ Blog da intelbras]
+:*[http://forum.intelbras.com.br/ Fórum Intelbras]
+
+</div>
+
+|}
+|}
+
+<html>
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-164238970-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-164238970-1');
+</script>
+
+<div align=center><img src='https://contador.s12.com.br/img-5DAA4dd58xyzyaA9-29.gif' border='0' alt='acesso gratis'></div></html>
